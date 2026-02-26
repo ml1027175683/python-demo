@@ -56,7 +56,7 @@ students_data = [
 
 # 写入JSON文件
 with open("students.json", "w", encoding="utf-8") as f:
-    json.dump(students_data, f, ensure_ascii=False, indent=2)
+    json.dump(students_data, f, ensure_ascii=False)
 
 print("学生数据已写入students.json文件")
 
@@ -119,6 +119,7 @@ for age in test_ages:
 print("\n=== 练习任务 ===")
 # TODO: 创建一个程序，读取一个文本文件，统计其中每个单词出现的次数
 # TODO: 编写一个日志记录函数，可以将信息写入日志文件
+
 # TODO: 创建一个配置文件读取器，可以从JSON文件中读取配置信息
 
 # 在这里完成你的练习代码

@@ -15,6 +15,9 @@
 import pandas as pd
 import numpy as np
 
+
+
+
 # 1. 创建Series
 # 从列表创建
 series1 = pd.Series([1, 3, 5, 7, 9])
@@ -26,6 +29,7 @@ series2 = pd.Series([1, 3, 5, 7, 9], index=['a', 'b', 'c', 'd', 'e'])
 print("\n带自定义索引的Series:")
 print(series2)
 print(f"索引为'b'的值: {series2['b']}")
+
 
 # 从字典创建
 data_dict = {'苹果': 5, '香蕉': 3, '橙子': 8}
@@ -53,7 +57,6 @@ print("\n数据类型:")
 print(df.dtypes)
 print("\n基本统计信息:")
 print(df.describe())
-
 # 4. 数据选取和筛选
 print("\n选取'姓名'列:")
 print(df['姓名'])
@@ -105,7 +108,7 @@ except FileNotFoundError:
 
 # 7. 数据分组和聚合
 print("\n按价格分组统计销量:")
-loaded_df['价格区间'] = pd.cut(loaded_df['价格'], bins=[0, 10, 15, 20], labels=['低价', '中价', '高价'])
+loaded_df['价格区间'] = pd.cut(loaded_df['价格'], bins=[0, 10, 15, 20,25], labels=['低价', '中价', '高价', '高高价'])
 grouped = loaded_df.groupby('价格区间')['销量'].mean()
 print(grouped)
 

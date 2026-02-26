@@ -14,6 +14,7 @@
 
 import numpy as np
 
+print("NumPy version:", np.__version__)
 # 1. 创建数组
 # 从列表创建数组
 arr1 = np.array([1, 2, 3, 4, 5])
@@ -41,7 +42,7 @@ print("随机数组:")
 print(random_arr)
 
 # 2. 数组属性
-arr2 = np.array([[1, 2, 3], [4, 5, 6]])
+arr2 = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])
 print(f"\n数组形状: {arr2.shape}")
 print(f"数组维度: {arr2.ndim}")
 print(f"数组大小: {arr2.size}")

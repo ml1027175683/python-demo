@@ -23,7 +23,6 @@ plt.rcParams['axes.unicode_minus'] = False    # 用来正常显示负号
 # 1. 基本折线图
 x = np.linspace(0, 10, 100)
 y = np.sin(x)
-
 plt.figure(figsize=(10, 6))
 plt.plot(x, y)
 plt.title('正弦函数图像')
@@ -52,7 +51,7 @@ categories = ['A', 'B', 'C', 'D', 'E']
 values = [23, 45, 56, 78, 32]
 
 plt.figure(figsize=(10, 6))
-bars = plt.bar(categories, values, color=['red', 'blue', 'green', 'orange', 'purple'])
+bars = plt.bar(categories, values, color=['#600080', 'blue', 'green', 'orange', 'purple'])
 plt.title('各类别数值对比')
 plt.xlabel('类别')
 plt.ylabel('数值')
